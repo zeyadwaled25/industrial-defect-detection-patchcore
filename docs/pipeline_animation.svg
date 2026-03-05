@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 880 180" width="880" height="180">
+  <defs>
+    <style>
+      @keyframes flow {
+        from { stroke-dashoffset: 24; }
+        to   { stroke-dashoffset: 0;  }
+      }
+      .arrow { stroke-dasharray: 8,4; animation: flow 0.5s linear infinite; }
+    </style>
+  </defs>
+
+  <!-- ── Background ── -->
+  <rect width="880" height="180" rx="14" fill="#0d1117"/>
+
+  <!-- ── Title ── -->
+  <text x="440" y="26" text-anchor="middle" fill="#e6edf3"
+        font-size="15" font-weight="bold"
+        font-family="'Segoe UI',Helvetica,Arial,sans-serif">
+    &#127981;  PatchCore · Industrial Defect Detection Pipeline
+  </text>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 1 · Input Image  (Blue  #3b82f6)                    -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="35" y="40" width="110" height="65" rx="10"
+        fill="#161b2e" stroke="#3b82f6" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="90" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#128247;</text>
+  <text x="90" y="83"  text-anchor="middle" fill="#93c5fd"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">Input</text>
+  <text x="90" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">Image</text>
+
+  <!-- arrow 1 -->
+  <line x1="145" y1="73" x2="168" y2="73" stroke="#3b82f6" stroke-width="2" class="arrow"/>
+  <polygon points="168,69 175,73 168,77" fill="#3b82f6"/>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 2 · Pre-process  (Cyan  #06b6d4)                    -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="175" y="40" width="110" height="65" rx="10"
+        fill="#0c1a2e" stroke="#06b6d4" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="0.3s" repeatCount="indefinite"/>
+  </rect>
+  <text x="230" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#9881;</text>
+  <text x="230" y="83"  text-anchor="middle" fill="#67e8f9"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">Pre-</text>
+  <text x="230" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">process</text>
+
+  <!-- arrow 2 -->
+  <line x1="285" y1="73" x2="308" y2="73" stroke="#06b6d4" stroke-width="2" class="arrow"/>
+  <polygon points="308,69 315,73 308,77" fill="#06b6d4"/>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 3 · CNN Features  (Purple  #8b5cf6)                 -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="315" y="40" width="110" height="65" rx="10"
+        fill="#1a1030" stroke="#8b5cf6" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="0.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="370" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#129504;</text>
+  <text x="370" y="83"  text-anchor="middle" fill="#c4b5fd"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">CNN</text>
+  <text x="370" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">Features</text>
+
+  <!-- arrow 3 -->
+  <line x1="425" y1="73" x2="448" y2="73" stroke="#8b5cf6" stroke-width="2" class="arrow"/>
+  <polygon points="448,69 455,73 448,77" fill="#8b5cf6"/>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 4 · Memory Bank  (Indigo  #6366f1)                  -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="455" y="40" width="110" height="65" rx="10"
+        fill="#111827" stroke="#6366f1" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="0.9s" repeatCount="indefinite"/>
+  </rect>
+  <text x="510" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#128190;</text>
+  <text x="510" y="83"  text-anchor="middle" fill="#a5b4fc"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">Memory</text>
+  <text x="510" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">Bank</text>
+
+  <!-- arrow 4 -->
+  <line x1="565" y1="73" x2="588" y2="73" stroke="#6366f1" stroke-width="2" class="arrow"/>
+  <polygon points="588,69 595,73 588,77" fill="#6366f1"/>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 5 · NN Scoring  (Amber  #f59e0b)                    -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="595" y="40" width="110" height="65" rx="10"
+        fill="#1c1409" stroke="#f59e0b" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="1.2s" repeatCount="indefinite"/>
+  </rect>
+  <text x="650" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#128208;</text>
+  <text x="650" y="83"  text-anchor="middle" fill="#fcd34d"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">NN</text>
+  <text x="650" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">Scoring</text>
+
+  <!-- arrow 5 -->
+  <line x1="705" y1="73" x2="728" y2="73" stroke="#f59e0b" stroke-width="2" class="arrow"/>
+  <polygon points="728,69 735,73 728,77" fill="#f59e0b"/>
+
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <!--  BOX 6 · Anomaly Heatmap  (Red  #ef4444)                 -->
+  <!-- ══════════════════════════════════════════════════════════ -->
+  <rect x="735" y="40" width="110" height="65" rx="10"
+        fill="#1c0808" stroke="#ef4444" stroke-width="2">
+    <animate attributeName="opacity" values="0.8;1;0.8"
+             dur="1.8s" begin="1.5s" repeatCount="indefinite"/>
+  </rect>
+  <text x="790" y="63"  text-anchor="middle" font-size="20" font-family="Arial">&#128293;</text>
+  <text x="790" y="83"  text-anchor="middle" fill="#fca5a5"  font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">Anomaly</text>
+  <text x="790" y="97"  text-anchor="middle" fill="#64748b"  font-size="10"
+        font-family="'Segoe UI',Arial,sans-serif">Heatmap</text>
+
+  <!-- ── Travelling particle ── -->
+  <path id="pipeline-path"
+        d="M90,73 L230,73 L370,73 L510,73 L650,73 L790,73"
+        fill="none" stroke="none"/>
+  <circle r="4" fill="#ffffff">
+    <animateMotion dur="3s" repeatCount="indefinite" calcMode="linear">
+      <mpath xlink:href="#pipeline-path"/>
+    </animateMotion>
+    <animate attributeName="opacity" values="0;0.9;0.9;0.9;0.9;0"
+             dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- ── Step captions ── -->
+  <text x="90"  y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9312; Upload test img</text>
+  <text x="230" y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9313; Resize + Denoise</text>
+  <text x="370" y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9314; Multi-scale patches</text>
+  <text x="510" y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9315; Normal patterns stored</text>
+  <text x="650" y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9316; k=1 NN distance</text>
+  <text x="790" y="118" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">&#9317; Jet colormap overlay</text>
+
+  <!-- ── Divider ── -->
+  <line x1="35" y1="132" x2="845" y2="132" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- ── Result footer ── -->
+  <text x="190" y="150" text-anchor="middle" fill="#22c55e" font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">&#10003; Normal Product</text>
+  <text x="190" y="164" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">Score &#8804; Threshold</text>
+
+  <text x="440" y="150" text-anchor="middle" fill="#94a3b8" font-size="11"
+        font-family="'Segoe UI',Arial,sans-serif">Adjustable Threshold (0.0 – 5.0)</text>
+  <text x="440" y="164" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">via Streamlit sidebar slider</text>
+
+  <text x="690" y="150" text-anchor="middle" fill="#ef4444" font-size="11"
+        font-weight="bold" font-family="'Segoe UI',Arial,sans-serif">&#10007; Defect Detected</text>
+  <text x="690" y="164" text-anchor="middle" fill="#475569" font-size="9"
+        font-family="'Segoe UI',Arial,sans-serif">Score &gt; Threshold</text>
+</svg>
