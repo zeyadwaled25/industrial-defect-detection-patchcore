@@ -252,9 +252,3 @@ is_defect = score > threshold      # user-configurable
 
 **Zeyad Waled**  
 Machine Learning Engineer · AI Engineer
-
----
-
-<p align="center">
-  Made with ❤️ using PatchCore anomaly detection
-</p>
